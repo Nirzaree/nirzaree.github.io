@@ -9,12 +9,15 @@ I love writing, and have been maintaining a [blog](https://nirzaree.wordpress.co
 *Selected Articles* 
 
 **Technical**
-* [Building an R Shiny app for data collection and visualization](https://nirzaree.wordpress.com/2020/10/11/building-a-webapp-for-data-collection-visualization-using-r-shiny/) 
+* [How to implement STAC Specs for geospatial datasets](https://nirzaree.wordpress.com/2026/02/19/how-to-implement-stac-specs-for-geospatial-datasets/)
 
+* [Building an R Shiny app for data collection and visualization](https://nirzaree.wordpress.com/2020/10/11/building-a-webapp-for-data-collection-visualization-using-r-shiny/) 
 
 * [Setting up conductive inkjet printing](https://nirzaree.wordpress.com/2016/12/07/setting-up-conductive-inkjet-printing/)
 
-**Gardening**
+**Climate / Gardening**
+* [Cool roofs for cool cities](https://nirzaree.wordpress.com/2026/09/09/cool-roofs-for-cool-cities/)
+
 * [How to make leaf mould compost on a terrace](https://nirzaree.wordpress.com/2024/09/18/how-to-make-leaf-mould-compost-on-a-terrace/)
 
 * [How to grow vegetables in wooden fruit boxes](https://nirzaree.wordpress.com/2021/06/20/easiest-way-to-grow-vegetables-in-the-terrace/) *featured on [The Better India]( https://www.thebetterindia.com/258222/how-to-grow-okra-sweet-potatoes-other-veggies-plastic-free-ecofriendly-terrace-gardening/)*
